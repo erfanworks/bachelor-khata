@@ -1,6 +1,6 @@
 # Bachelor Khata
 
-**A shared expense and mess management app for bachelors — built with Flutter, GetX, and Firebase.**
+**A shared expense and mess management app for bachelors. I built it with Flutter, GetX, and Firebase.**
 
 <p>
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
@@ -11,16 +11,16 @@
 
 ## Overview
 
-Bachelor Khata helps bachelor households track shared living costs — mess meals, bazar (grocery) expenses, and monthly settlements — without the usual notebook chaos. Members log expenses, see who owes what, and get notified about updates in real time.
+I built Bachelor Khata for bachelor households that share living costs. It tracks mess meals, bazar (grocery) expenses, and monthly settlements. Members log expenses. They can see who owes what. Everyone gets notified about updates in real time. It replaces the usual notebook chaos.
 
 ## Key Features
 
-- **Shared expense tracking** — log daily bazar and household costs per member
-- **Mess/meal management** — meal counts and per-member cost splitting
-- **Real-time sync** — Cloud Firestore keeps every member's view up to date
-- **Authentication** — Firebase Auth with persistent sessions
-- **Notifications** — FCM push notifications plus scheduled local reminders
-- **Monthly settlement view** — clear balances so settling up takes minutes
+- **Shared expense tracking** - log daily bazar and household costs per member
+- **Mess/meal management** - meal counts and per-member cost splitting
+- **Real-time sync** - Cloud Firestore keeps every member's view up to date
+- **Authentication** - Firebase Auth with persistent sessions
+- **Notifications** - FCM push notifications plus scheduled local reminders
+- **Monthly settlement view** - clear balances so settling up takes minutes
 
 ## Tech Stack
 
@@ -58,9 +58,9 @@ Configure your own Firebase project (Auth + Firestore + FCM) with `flutterfire c
 
 ## License
 
-This project is licensed under the MIT License — see [LICENSE](LICENSE) for details.
+This project is licensed under the MIT License - see [LICENSE](LICENSE) for details.
 
 ## Developer
 
-Built by [Md. Erfan Hasnat](https://github.com/erfanworks) — Flutter Developer | iOS & Android Apps | Full-Cycle Product Dev.
+I'm [Md. Erfan Hasnat](https://github.com/erfanworks), a Flutter developer in Dhaka, Bangladesh. I build iOS and Android apps.
 Portfolio: https://shawon-flutter.vercel.app
